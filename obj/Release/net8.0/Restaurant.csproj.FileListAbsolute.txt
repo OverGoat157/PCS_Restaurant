@@ -1,0 +1,15 @@
+/home/overgoat/study/programming_corporate_systems/Restaurant/bin/Release/net8.0/Restaurant
+/home/overgoat/study/programming_corporate_systems/Restaurant/bin/Release/net8.0/Restaurant.deps.json
+/home/overgoat/study/programming_corporate_systems/Restaurant/bin/Release/net8.0/Restaurant.runtimeconfig.json
+/home/overgoat/study/programming_corporate_systems/Restaurant/bin/Release/net8.0/Restaurant.dll
+/home/overgoat/study/programming_corporate_systems/Restaurant/bin/Release/net8.0/Restaurant.pdb
+/home/overgoat/study/programming_corporate_systems/Restaurant/obj/Release/net8.0/Restaurant.GeneratedMSBuildEditorConfig.editorconfig
+/home/overgoat/study/programming_corporate_systems/Restaurant/obj/Release/net8.0/Restaurant.AssemblyInfoInputs.cache
+/home/overgoat/study/programming_corporate_systems/Restaurant/obj/Release/net8.0/Restaurant.AssemblyInfo.cs
+/home/overgoat/study/programming_corporate_systems/Restaurant/obj/Release/net8.0/Restaurant.csproj.CoreCompileInputs.cache
+/home/overgoat/study/programming_corporate_systems/Restaurant/obj/Release/net8.0/Restaurant.sourcelink.json
+/home/overgoat/study/programming_corporate_systems/Restaurant/obj/Release/net8.0/Restaurant.dll
+/home/overgoat/study/programming_corporate_systems/Restaurant/obj/Release/net8.0/refint/Restaurant.dll
+/home/overgoat/study/programming_corporate_systems/Restaurant/obj/Release/net8.0/Restaurant.pdb
+/home/overgoat/study/programming_corporate_systems/Restaurant/obj/Release/net8.0/Restaurant.genruntimeconfig.cache
+/home/overgoat/study/programming_corporate_systems/Restaurant/obj/Release/net8.0/ref/Restaurant.dll

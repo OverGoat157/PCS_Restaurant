@@ -1,0 +1,5 @@
+/home/overgoat/study/programming_corporate_systems/Restaurant/publish/Restaurant
+/home/overgoat/study/programming_corporate_systems/Restaurant/publish/Restaurant.dll
+/home/overgoat/study/programming_corporate_systems/Restaurant/publish/Restaurant.deps.json
+/home/overgoat/study/programming_corporate_systems/Restaurant/publish/Restaurant.runtimeconfig.json
+/home/overgoat/study/programming_corporate_systems/Restaurant/publish/Restaurant.pdb
